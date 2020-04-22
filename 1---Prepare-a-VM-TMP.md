@@ -58,3 +58,10 @@ chmod 700 .ssh/
 chmod 644 .ssh/config 
 ssh-copy-id node1
 ```
+
+Poweroff this machine and convert it to template in vCenter.
+Populate 3 VMs from this machine and:
+```bash
+hostnamectl set-hostname node#.ceph.cls
+```
+And of course change ip address of ens192 and ens224 accordingly.
