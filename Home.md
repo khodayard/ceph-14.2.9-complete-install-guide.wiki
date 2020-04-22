@@ -17,3 +17,8 @@ Welcome to the ceph-14.2.9-complete-install-guide wiki!
 * Understanding this document need basic knowledge of linux and `ceph` architecture, so don't jump in before knowing what you are doing!
 * I've used [ceph official docs](https://docs.ceph.com/docs/) and mainly this doc [here](https://www.server-world.info/en/note?os=CentOS_7&p=ceph14&f=1).
 
+Proceed to:
+
+1. [Prepare a VM TMP](https://github.com/khodayard/ceph-14.2.9-complete-install-guide/wiki/1---Prepare-a-VM-TMP)
+
+2. [Ceph Installation](https://github.com/khodayard/ceph-14.2.9-complete-install-guide/wiki/2-Ceph-Installation)
