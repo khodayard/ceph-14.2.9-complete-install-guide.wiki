@@ -140,3 +140,5 @@ grafana will be downloaded from docker.io and in Iran you will need VPN for it, 
 Remember to change nameserver back when you're done with the installation.
 
 Every ansible run will need this VPN settings or grafana-server will fail on node1, but it worths it!
+
+You can find some screenshots [here](https://www.linkedin.com/posts/khodayar_ansible-ceph-howto-activity-6658667172354637824-Yq2L/)
