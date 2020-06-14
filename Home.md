@@ -1,7 +1,7 @@
 Welcome to the ceph-14.2.9-complete-install-guide wiki!
 
 # Architecture and assumptions:
-* I have tried many methods to install `ceph`. Although installation and configuration is the **easiest part** in `ceph` administration but there's always some glitches and headaches. Last time the problem was that I've decided to install `Nautilus` and `ceph-deploy` could not have been instructed to install this version and was insisting on installing `Mimic` which was too old for me. If you are OK with Mimic then I think `ceph-deploy` is the best option for you. But I love this version os howto of mine :D 
+* I have tried many methods to install `ceph`. Although installation and configuration is the **easiest part** in `ceph` administration but there's always some glitches and headaches. Last time the problem was that I've decided to install `Nautilus` and `ceph-deploy` could not have been instructed to install this version and was insisting on installing `Mimic` which was too old for me. If you are OK with Mimic then I think `ceph-deploy` is the best option for you. But I love this version of howto of mine :D 
 * I'm going to configure 3 nodes, each having two network card for public and private network and each having 1 hdd for OS and 4 HDD as OSD
 * I'm going to use this cluster as a test bed to check if my application is OK to work with an S3 API or not, so this installation is **not** good for production use. And I'm going to install and config `rgw` (`radosgw`).
 * I'm going to install only one monitor to keep is as simple as possible.
